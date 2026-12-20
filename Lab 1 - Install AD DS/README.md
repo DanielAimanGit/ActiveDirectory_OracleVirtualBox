@@ -140,7 +140,7 @@ At the end of this lab:
 
 - The Windows Server virtual machine has a static IP address
 - The Active Directory Domain Services role is installed
-- The server is promoted to a DC
+- The server is promoted to a Domain Controller
 - A new Active Directory forest named **DanLab.com** is created
 - The environment is ready for domain user and client management
 
@@ -182,4 +182,4 @@ Possible causes:
 
 I learned how to prepare a Windows Server environment for Active Directory by configuring a static IP address, installing the AD DS role, and promoting the server to a Domain Controller.
 
-This lab also helped me understand the relatiosip between Active Directory, DNS, forests, domains, and Global Catalog services when building a Windows domain environment.
+This lab also helped me understand the relationship between Active Directory, DNS, forests, domains, and Global Catalog services when building a Windows domain environment.
