@@ -37,6 +37,7 @@ As the IT administrator, I need to configure a Windows Server virtual machine as
 
 ### Step 1: Configure a Static IP Address
 
+- Go to Server Manager > Local Server
 - Open **Network Connections**
 - Right-click **Ethernet 2** and select **Properties**
 - Select **Internet Protocol Version 4 (TCP/IPv4)**
