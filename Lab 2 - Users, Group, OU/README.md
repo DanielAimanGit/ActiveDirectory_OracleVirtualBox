@@ -55,5 +55,37 @@ Active Directory Users and Computers is a management tool used to create and man
 
 <img width="1920" height="983" alt="1_Active Directory User and Computers" src="https://github.com/user-attachments/assets/3334e3bf-448a-40c0-8ae3-0fdbd29b96a5" />
 
+### Step 2: Create Organizational Units
 
+- Right-click the **DanLab.com** domain
+- Select **New** > **Organizational Unit**
+- Enter the name of the department
+- Keep **Protect container from accidental deletion** selected
+- Click **OK**
+- Repeat the process for the remaining departments
+
+The following Organizational Units were created:
+
+- **Admin**
+- **HR**
+- **IT**
+
+Organizational Units help administrators organize users and other directory objects according to departments or administrative requirements.
+
+<img width="1920" height="983" alt="2_Organizational Unit" src="https://github.com/user-attachments/assets/347e6670-52c1-4f13-ba91-6b816eebb5f2" />
+
+<img width="1920" height="983" alt="2_Department" src="https://github.com/user-attachments/assets/f71305c3-0bb3-492c-81ee-59cb365010fe" />
+
+<img width="1920" height="983" alt="2_New Object" src="https://github.com/user-attachments/assets/58d2a27d-fc5d-4145-8540-9256fb7d2e90" />
+
+### Step 3: Create a Security Group
+
+- Navigate to the **HR** Organizational Unit
+- Right-click the OU and select **New** > **Group**
+- Enter the group name: **HR-Users**
+- Click **OK**
+
+<img width="1920" height="983" alt="3_Add security group" src="https://github.com/user-attachments/assets/88057446-4562-4a12-bd9f-fa6911f58c1a" />
+
+<img width="1920" height="983" alt="3_Add security Object Group" src="https://github.com/user-attachments/assets/f112873a-d58f-4847-8773-614eef76a0db" />
 
