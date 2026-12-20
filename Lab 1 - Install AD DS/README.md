@@ -59,3 +59,24 @@ A Domain Controller should use a static IP address to maintain consistent networ
 
 <img width="1920" height="983" alt="1_Ip_Config" src="https://github.com/user-attachments/assets/8bd473e6-130f-44ff-8f28-80a3d9b0ab4d" />
 
+### Step 2: Install the AD DS Role
+
+- Open **Server Manager**
+- Select **Add Roles and Features**
+- Choose **Role-based or feature-based installation**
+- Select the local server, **DC01**
+- Under **Server Roles**, select **Active Directory Domain Services**
+- Click **Add Features** when prompted
+- Continue through the wizard and select **Install**
+
+This step installs the Windows Server role required to support Active Directory in the environment.
+
+<img width="1920" height="983" alt="2_Add Roles and Features" src="https://github.com/user-attachments/assets/d9e25f0c-ce3a-4ee6-ad88-33520df15eda" />
+
+<img width="1920" height="983" alt="2_Installation Type" src="https://github.com/user-attachments/assets/34e68472-e961-46d2-b815-a3777503f8ab" />
+
+<img width="1920" height="983" alt="2_Server Roles" src="https://github.com/user-attachments/assets/d21e597e-b353-4f8a-b030-56e3c5a19615" />
+
+<img width="1920" height="983" alt="2_Install" src="https://github.com/user-attachments/assets/072f6690-996e-43ac-ba98-d081130def75" />
+
+<img width="1920" height="983" alt="2_Install" src="https://github.com/user-attachments/assets/97b62021-56ac-487d-9ff6-bec780b96833" />
