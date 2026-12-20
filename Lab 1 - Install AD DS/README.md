@@ -86,4 +86,9 @@ This step installs the Windows Server role required to support Active Directory 
 - After the AD DS role installation finishes, open **Server Manager**
 - Select the notification flag
 - Click **Promote this server to a domain controller**
+- The Active Directory Domain Services Configuration Wizard will open
+
+This step begins the process of configuring the server as a Domain Controller.
+
+<img width="1920" height="983" alt="3_Promote Domain" src="https://github.com/user-attachments/assets/0e165c92-c72f-489f-a9ff-130edab676d3" />
 
