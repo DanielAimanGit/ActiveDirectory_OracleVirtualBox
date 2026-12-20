@@ -39,3 +39,21 @@ As the IT administrator, I need to create Organizational Units for different dep
 - Active Directory Users and Computers
 - Organizational Unit
 - Active Directory Security Groups
+
+## Administrative Workflow
+
+### Step 1: Open Active Directory Users and Computers
+
+- Open **Server Manager**
+- Select **Tools**
+- Click **Active Directory Users and Computers**
+- Expand the **DanLab.com** domain 
+
+Active Directory Users and Computers is a management tool used to create and manage directory objects such as users, groups, computers, and Organizational Units.
+
+<img width="1920" height="983" alt="1_Tools" src="https://github.com/user-attachments/assets/b9a2c628-3c6b-4593-b840-86bfa2f221d2" />
+
+<img width="1920" height="983" alt="1_Active Directory User and Computers" src="https://github.com/user-attachments/assets/3334e3bf-448a-40c0-8ae3-0fdbd29b96a5" />
+
+
+
