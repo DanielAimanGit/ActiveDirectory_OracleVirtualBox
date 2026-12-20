@@ -47,7 +47,7 @@ As the IT administrator, I need to create Organizational Units for different dep
 - Open **Server Manager**
 - Select **Tools**
 - Click **Active Directory Users and Computers**
-- Expand the **DanLab.com** domain 
+- Expand the **DanLab.com** by right clicking
 
 Active Directory Users and Computers is a management tool used to create and manage directory objects such as users, groups, computers, and Organizational Units.
 
