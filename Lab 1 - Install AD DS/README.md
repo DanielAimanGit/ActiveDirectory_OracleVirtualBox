@@ -117,3 +117,20 @@ DNS allows domain devices to locate Active Directory services, while the Global 
 <img width="1920" height="983" alt="3_Add Password" src="https://github.com/user-attachments/assets/a4390d95-183b-493e-9668-412b6cded165" />
 
 <img width="1920" height="983" alt="3_Install" src="https://github.com/user-attachments/assets/56a6bb48-ce15-4f08-aac7-028f001361d1" />
+
+### Step 7: Restart and Verify the Configuration
+
+- Sign in after the server restarts
+- Open **Server Manager**
+- Navigate to **Local Server**
+- Verify the computer name and domain information
+- Confirm that the server is configured with the correct IP address
+
+The following configuration should be visible:
+
+- Computer name: **DC01**
+- Domain: **DanLab.com**
+- IPv4 address: **170.16.0.1**
+
+<img width="1920" height="983" alt="4_Verify Configuration" src="https://github.com/user-attachments/assets/74ec05ae-fc30-4411-840e-c93e1ccafddc" />
+
