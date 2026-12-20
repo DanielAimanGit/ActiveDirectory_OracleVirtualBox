@@ -134,3 +134,52 @@ The following configuration should be visible:
 
 <img width="1920" height="983" alt="4_Verify Configuration" src="https://github.com/user-attachments/assets/74ec05ae-fc30-4411-840e-c93e1ccafddc" />
 
+## Expected Outcome
+
+At the end of this lab:
+
+- The Windows Server virtual machine has a static IP address
+- The Active Directory Domain Services role is installed
+- The server is promoted to a DC
+- A new Active Directory forest named **DanLab.com** is created
+- The environment is ready for domain user and client management
+
+## Common Issues and Troubleshooting
+
+### Issue 1: Static IP Configuration Problems
+
+Possible causes:
+
+- Incorrect IPv4 settings
+- Wrong network adapter selected
+- DNS server address configured incorrectly
+
+### Issue 2: AD DS Role Installation Problems
+
+Possible causes:
+
+- Required server features are unavailable
+- Installation was interrupted
+- Incorrect server selected during installation
+
+### Issue 3: Server Cannot Be Promoted to a Domain Controller
+
+Possible causes:
+
+- Static IP address is not configured
+- DNS settings are incorrect
+- AD DS role installation did not complete successfully
+
+### Issue 4: Domain Configuration Validation Fails
+
+Possible causes:
+
+- Incorrect domain name configuration
+- Network configuration problems
+- DNS-related issues
+
+## What I Learned
+
+I learned how to prepare a Windows Server environment for Active Directory by configuring a static IP address, installing the AD DS role, and promoting the server to a Domain Controller.
+
+This lab also helped me understand the relatiosip between Active Directory, DNS, forests, domains, and Global Catalog services when building a Windows domain environment.
