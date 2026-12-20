@@ -24,3 +24,5 @@ As the IT administrator, I need to configure a Windows Server virtual machine as
 - Configure a static IP address for the server
 - Install the Active Directory Domain Services role
 - Promote the server to a Domain Controller
+- Create a new Active Directory forest
+- Verify the Domain Controller configuration
