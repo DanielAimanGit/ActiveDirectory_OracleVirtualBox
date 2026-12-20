@@ -83,9 +83,30 @@ Organizational Units help administrators organize users and other directory obje
 - Navigate to the **HR** Organizational Unit
 - Right-click the OU and select **New** > **Group**
 - Enter the group name: **HR-Users**
+- Set the Group scope to **Global**
+- Set the Group type to **Security**
 - Click **OK**
+
+Security groups allow administrators to assign permissions and manage access for multiple users without configuring each user individually.
 
 <img width="1920" height="983" alt="3_Add security group" src="https://github.com/user-attachments/assets/88057446-4562-4a12-bd9f-fa6911f58c1a" />
 
 <img width="1920" height="983" alt="3_Add security Object Group" src="https://github.com/user-attachments/assets/f112873a-d58f-4847-8773-614eef76a0db" />
 
+### Step 4: Create a Domain User Account
+
+- Navigate to the Organizational Unit where the account should be created
+- Right-click the OU and select **New** > **User**
+- Enter the user's first name and last name
+- Set the user logon name
+- Click **Next**
+- Enter and confirm a password
+- Click **Finish**
+
+This creates a domain user account that can be used to authenticate within the Active Directory environment.
+
+<img width="1920" height="983" alt="4_User Tab" src="https://github.com/user-attachments/assets/6025af72-74b6-4f99-8ee6-9968a77563d6" />
+
+<img width="1920" height="983" alt="4_Create User" src="https://github.com/user-attachments/assets/9cdf924c-f808-4794-856b-5c184294bcd3" />
+
+<img width="1920" height="983" alt="4_Create User 2" src="https://github.com/user-attachments/assets/16c2050a-7dbb-4eac-8fd3-867dfe814d7a" />
