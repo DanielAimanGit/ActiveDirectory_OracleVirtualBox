@@ -80,3 +80,10 @@ This step installs the Windows Server role required to support Active Directory 
 <img width="1920" height="983" alt="2_Install" src="https://github.com/user-attachments/assets/072f6690-996e-43ac-ba98-d081130def75" />
 
 <img width="1920" height="983" alt="2_Install" src="https://github.com/user-attachments/assets/97b62021-56ac-487d-9ff6-bec780b96833" />
+
+### Step 3: Promote the Server to a Domain Controller
+
+- After the AD DS role installation finishes, open **Server Manager**
+- Select the notification flag
+- Click **Promote this server to a domain controller**
+
