@@ -110,3 +110,23 @@ This creates a domain user account that can be used to authenticate within the A
 <img width="1920" height="983" alt="4_Create User" src="https://github.com/user-attachments/assets/9cdf924c-f808-4794-856b-5c184294bcd3" />
 
 <img width="1920" height="983" alt="4_Create User 2" src="https://github.com/user-attachments/assets/16c2050a-7dbb-4eac-8fd3-867dfe814d7a" />
+
+### Step 5: Add the User to a Security Group
+
+- Locate the **Daniel Aiman** user account
+- Right-click the account and select **Properties**
+- Open the **Member Of** tab
+- Click **Add**
+- Enter the security group name: **IT-Users**
+- Click **Check Names** to verify the group
+- Click **OK**
+- Select **Apply** to save the changes
+
+Adding users to security groups allows administrators to manage permissions based on group membership instead of assigning access individually.
+
+<img width="1920" height="983" alt="5_Add User to Security" src="https://github.com/user-attachments/assets/13bc565a-36fe-4cca-ba6f-12c714031997" />
+
+<img width="1920" height="983" alt="5_Add Security" src="https://github.com/user-attachments/assets/706805f9-3df0-48f7-b092-ab75538759d2" />
+
+<img width="1920" height="983" alt="5_Add Security" src="https://github.com/user-attachments/assets/0ecdbd40-94be-403f-bae7-a2cff84653fc" />
+
