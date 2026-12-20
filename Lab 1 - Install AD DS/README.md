@@ -35,3 +35,12 @@ As the IT administrator, I need to configure a Windows Server virtual machine as
 - DNS
 - Server Manager
 
+### Step 1: Configure a Static IP Address
+
+- Open **Network Connections**
+- Right-click **Ethernet 2** and select **Properties**
+- Select **Internet Protocol Version 4 (TCP/IPv4)**
+- Click **Properties**
+- Select **Use the following IP address**
+
+A Domain Controller should use a static IP address to maintain consistent network communication and DNS registration.
