@@ -104,14 +104,16 @@ A forest is the highest-level structure in Active Directory. It contains one or 
 
 ### Step 5: Configure Domain Controller Options
 
-- Set the forest functional level to **Windows Server 2025**
-- Set the domain functional level to **Windows Server 2025**
 - Keep **DNS Server** selected
 - Keep **Global Catalog (GC)** selected
 - Leave **Read Only Domain Controller (RODC)** unchecked
+- Configure the DRSM password 
 - Continue through the wizard
-
+- Select **Install** to begin the promotion process
+- Allow the server to restart automatically
+   
 DNS allows domain devices to locate Active Directory services, while the Global Catalog helps users and services search directory information across the forest.
 
 <img width="1920" height="983" alt="3_Add Password" src="https://github.com/user-attachments/assets/a4390d95-183b-493e-9668-412b6cded165" />
 
+<img width="1920" height="983" alt="3_Install" src="https://github.com/user-attachments/assets/56a6bb48-ce15-4f08-aac7-028f001361d1" />
