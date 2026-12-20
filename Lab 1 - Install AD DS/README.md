@@ -49,3 +49,12 @@ As the IT administrator, I need to configure a Windows Server virtual machine as
   - Preferred DNS server: **127.0.0.1**
     
 A Domain Controller should use a static IP address to maintain consistent network communication and DNS registration.
+
+<img width="1920" height="983" alt="1_Ethernet" src="https://github.com/user-attachments/assets/8d93435f-e733-4a3e-a87d-278d1ed100a3" />
+
+<img width="1920" height="983" alt="1_Ethernet Properties" src="https://github.com/user-attachments/assets/96da5087-f44c-4ded-bb71-e5ef7d6cf2f4" />
+
+<img width="1920" height="983" alt="1_IPv4 Properties" src="https://github.com/user-attachments/assets/ccee4154-6977-4789-bdd9-0871bbd239e6" />
+
+<img width="1920" height="983" alt="1_Ip_Config" src="https://github.com/user-attachments/assets/8bd473e6-130f-44ff-8f28-80a3d9b0ab4d" />
+
