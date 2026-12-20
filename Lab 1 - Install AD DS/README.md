@@ -11,4 +11,4 @@
 
 This lab documents the initial deployment of Active Directory Domain Services (AD DS) in a Windows Server environment.
 
-The purpose of this lab is to demonstrate the administrative workflow required to prepare a Windows Server virtual machine, configure its network seting, install AD DS, and promote the server to a Domain Controller.
+The purpose of this lab is to demonstrate the administrative workflow required to prepare a Windows Server virtual machine, configure its network settings, install AD DS, and promote the server to a Domain Controller.
