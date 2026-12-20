@@ -92,3 +92,26 @@ This step begins the process of configuring the server as a Domain Controller.
 
 <img width="1920" height="983" alt="3_Promote Domain" src="https://github.com/user-attachments/assets/0e165c92-c72f-489f-a9ff-130edab676d3" />
 
+### Step 4: Create a New Active Directory Forest
+
+- Under **Deployment Configuration**, select **Add a new forest**
+- Enter the root domain name: **DanLab.com**
+- Click **Next** to continue
+
+A forest is the highest-level structure in Active Directory. It contains one or more domains that share a common directory structure and configuration.
+
+<img width="1920" height="983" alt="3_New Forest" src="https://github.com/user-attachments/assets/94e771d7-1452-44e6-9c83-2c6844e627cc" />
+
+### Step 5: Configure Domain Controller Options
+
+- Set the forest functional level to **Windows Server 2025**
+- Set the domain functional level to **Windows Server 2025**
+- Keep **DNS Server** selected
+- Keep **Global Catalog (GC)** selected
+- Leave **Read Only Domain Controller (RODC)** unchecked
+- Continue through the wizard
+
+DNS allows domain devices to locate Active Directory services, while the Global Catalog helps users and services search directory information across the forest.
+
+<img width="1920" height="983" alt="3_Add Password" src="https://github.com/user-attachments/assets/a4390d95-183b-493e-9668-412b6cded165" />
+
