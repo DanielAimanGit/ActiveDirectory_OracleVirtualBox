@@ -139,3 +139,33 @@ Adding users to security groups allows administrators to manage permissions base
 - Group membership is verified through the Member Of tab
 - The Active Directory domain is organized for further user and group management
 
+## Common Issues and Troubleshooting
+
+### Issue 1: Active Directory Users and Computers Is Unavailable
+
+Possible causes:
+
+- AD DS management tools are not installed
+- The required Windows Server tools are unavailable
+
+### Issue 2: Unable to Create an Organizational Unit
+
+Possible causes:
+
+- Insufficient account permissions
+- Incorrect domain or parent OU selected
+- Existing OU with the same name
+
+### Issue 3: Security Group Cannot Be Found
+
+Possible causes:
+
+- Incorrect group name entered
+- Security group was created in a different OU
+- Group was not created successfully
+
+## What I Learned
+
+I learned how to use Active Directory Users and Computers to manage users, groups, and Organizational Units within a domain.
+
+This lab helped me understand how Organizational Units organize directory objects and how security groups simplify user and permission management. I also gained practical experience creating domain user accounts and verifying their group membership.
