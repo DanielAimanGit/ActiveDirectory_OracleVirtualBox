@@ -26,3 +26,12 @@ As the IT administrator, I need to configure a Windows Server virtual machine as
 - Promote the server to a Domain Controller
 - Create a new Active Directory forest
 - Verify the Domain Controller configuration
+
+## Tools and Services Used
+
+- Oracle VirtualBox
+- Windows Server 2025
+- Active Directory Domain Services (AD DS)
+- DNS
+- Server Manager
+
