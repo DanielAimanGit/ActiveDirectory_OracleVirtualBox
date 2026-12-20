@@ -43,4 +43,9 @@ As the IT administrator, I need to configure a Windows Server virtual machine as
 - Click **Properties**
 - Select **Use the following IP address**
 
+  - IP address: **170.16.0.1**
+  - Subnet mask: **255.255.255.0**
+  - Default gateway: **Leave blank**
+  - Preferred DNS server: **127.0.0.1**
+    
 A Domain Controller should use a static IP address to maintain consistent network communication and DNS registration.
