@@ -130,3 +130,12 @@ Adding users to security groups allows administrators to manage permissions base
 
 <img width="1920" height="983" alt="5_Add Security" src="https://github.com/user-attachments/assets/0ecdbd40-94be-403f-bae7-a2cff84653fc" />
 
+## Expected Outcome
+
+- Three Organizational Units are created: **Admin**, **HR**, and **IT**
+- A security group named **HR-Users** is created
+- A domain user account named **Daniel Aiman** is created
+- The user account is added to the **IT-Users** security group
+- Group membership is verified through the Member Of tab
+- The Active Directory domain is organized for further user and group management
+
