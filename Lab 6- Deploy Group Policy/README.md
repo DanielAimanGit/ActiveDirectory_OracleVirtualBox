@@ -95,3 +95,16 @@ The mapped drive configuration allows the shared `Invoice` folder to be automati
 <img width="1920" height="983" alt="2_tabs" src="https://github.com/user-attachments/assets/11c73f47-b6c0-41d6-96b8-ffdf956c2433" />
 
 <img width="1920" height="983" alt="2_tabs" src="https://github.com/user-attachments/assets/6291c8cc-d286-43b1-ac3b-dc3fdbd2720b" />
+
+### Step 5: Verify the Mapped Drive
+
+- Sign in to the Windows client using a domain account within the `HR` organizational unit.
+- Open File Explorer.
+- Navigate to This PC.
+- Check the Network locations section.
+- Verify that the mapped network drive appears.
+
+The mapped network drive appears in File Explorer, confirming that the shared folder has been mapped on the Windows client.
+
+<img width="1280" height="960" alt="3_check mapped drive" src="https://github.com/user-attachments/assets/50802ae1-c61b-4379-836a-1f7e3b88e91a" />
+
