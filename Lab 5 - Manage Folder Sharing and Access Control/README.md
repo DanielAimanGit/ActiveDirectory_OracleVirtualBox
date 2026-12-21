@@ -72,3 +72,9 @@ The `Invoice` folder will be used as the shared folder for this lab.
 
 Share Permissions determine the level of access users have when accessing the folder over the network.
 
+<img width="1920" height="983" alt="1_sharing tab" src="https://github.com/user-attachments/assets/63cab396-ce8f-4fc2-8d25-a9142a0f77a3" />
+
+<img width="1920" height="983" alt="1_add hr users group" src="https://github.com/user-attachments/assets/241d7635-c5fe-4105-9c5c-be59dd839c82" />
+
+<img width="1920" height="983" alt="1_permission and apply" src="https://github.com/user-attachments/assets/51bd3b2e-89ad-478f-9e77-e461af8eee38" />
+
