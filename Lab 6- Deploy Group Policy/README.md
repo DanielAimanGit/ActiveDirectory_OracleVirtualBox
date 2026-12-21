@@ -40,3 +40,15 @@ As the IT administrator, I need to create a Group Policy Object and link it to t
 - Active Directory Domain Services (AD DS)
 - Group Policy Preferences
 - File Explorer
+
+### Step 1: Open Group Policy Management
+
+- Sign in to the Windows Server.
+- Open Server Manager.
+- Select Tools.
+- Open Group Policy Management.
+
+Group Policy Management is used to create, manage, and configure Group Policy Objects within the Active Directory environment.
+
+<img width="1920" height="983" alt="1_Tools Gp" src="https://github.com/user-attachments/assets/00f9e869-ab2b-4006-8241-14fc0fbcc001" />
+
