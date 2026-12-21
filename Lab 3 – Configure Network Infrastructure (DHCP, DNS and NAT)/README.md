@@ -226,4 +226,6 @@ This lab helped me understand how routing, NAT, and DHCP work together in a netw
 
 I learned that RRAS provides routing capabilities, while NAT allows multiple internal devices to share an external network connection. DHCP simplifies network administration by automatically assigning IP addresses and other network settings to client devices.
 
+I also learned that a DHCP server in an Active Directory environment needs to be authorized before it can distribute IP addresses. In addition, DHCP scope options are important because they provide clients with the correct default gtway and DNS server.
+
 These configurations are important for managing client connectivity and providing network services in a domain environment.
