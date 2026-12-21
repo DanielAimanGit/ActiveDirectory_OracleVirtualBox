@@ -52,3 +52,16 @@ Group Policy Management is used to create, manage, and configure Group Policy Ob
 
 <img width="1920" height="983" alt="1_Tools Gp" src="https://github.com/user-attachments/assets/00f9e869-ab2b-4006-8241-14fc0fbcc001" />
 
+### Step 2: Create and Link a Group Policy Object
+
+- Navigate to the `danlab.com` domain.
+- Right-click the `HR` organizational unit.
+- Select Create a GPO in this domain, and Link it here.
+- Enter `Invoice Map` as the GPO name.
+- Click OK to create the GPO.
+
+The `Invoice Map` GPO is created and linked to the `HR` organizational unit so that the policy can apply to users within that organizational unit.
+
+<img width="1920" height="983" alt="1_create Gp" src="https://github.com/user-attachments/assets/e2c78115-f925-45f2-9cd5-e0d7c5131438" />
+
+<img width="1920" height="983" alt="1_map" src="https://github.com/user-attachments/assets/0bbc1c01-b0cd-4421-a804-722e2fbe4633" />
