@@ -43,3 +43,43 @@ RRAS is configured to use NAT so internal clients can access the upstream networ
 - DHCP Server
 - Active Directory Domain Services (AD DS)
 - DHCP management console
+
+## Network Configuration
+
+The following values are visible in the lab screenshots:
+
+- **Server:** `DC01.DanLab.com`
+- **Upstream interface:** `Ethernet`
+- **Upstream IPv4 address:** `10.0.2.15` (DHCP)
+- **Internal interface:** `Ethernet 2`
+- **Internal IPv4 address:** `172.16.0.1`
+- **DHCP scope name:** `172.16.0.100-200`
+- **DHCP start address:** `172.16.0.100`
+- **DHCP end address:** `172.16.0.200`
+- **Subnet mask:** `255.255.255.0` (`/24`)
+- **Default gateway distributed by DHCP:** `172.16.0.1`
+
+The internal network uses the private IPv4 range `172.16.0.0/24`. The DHCP address range provides IP addresses between `172.16.0.100` and `172.16.0.200` to client devices.
+
+### Step 1: Install the Remote Access Role
+
+- Open **Server Manager**.
+- Select **Manage > Add Roles and Features**.
+- Choose **Role-based or feature-based installation**.
+- Select the local server, `DC01`.
+- Select the **Remote Access** server role.
+- Under Role Services, select **Routing**.
+- Add the required features when prompted.
+- Continue to the confirmation page and select **Install**.
+
+The Remote Access role provides routing capabilities. The Routing role service is required for configuring RRAS and NAT.
+
+<img width="1920" height="983" alt="1_Add roles and features" src="https://github.com/user-attachments/assets/c9ca41b9-430b-4ea4-924e-825d59683e7e" />
+
+<img width="1920" height="983" alt="1_Installation type" src="https://github.com/user-attachments/assets/5a031694-4a35-4ee6-b4fb-b2c31e4eb6b1" />
+
+<img width="1920" height="983" alt="1_Remote access" src="https://github.com/user-attachments/assets/9c1e209e-a2a9-483e-9657-2c00a778a88a" />
+
+<img width="1920" height="983" alt="1_routing" src="https://github.com/user-attachments/assets/00722266-f69f-45f4-be4e-b5938cf38665" />
+
+<img width="1920" height="983" alt="1_Install" src="https://github.com/user-attachments/assets/2ceae0ff-4525-4ba2-ba9c-8b58b4d7e0d1" />
