@@ -47,7 +47,7 @@ As the IT administrator, I need to configure a Windows Server virtual machine as
 - Click **Properties**
 - Select **Use the following IP address**
 
-  - IP address: **170.16.0.1**
+  - IP address: **172.16.0.1**
   - Subnet mask: **255.255.255.0**
   - Default gateway: **Leave blank**
   - Preferred DNS server: **127.0.0.1**
@@ -60,7 +60,8 @@ A Domain Controller should use a static IP address to maintain consistent networ
 
 <img width="1920" height="983" alt="1_IPv4 Properties" src="https://github.com/user-attachments/assets/ccee4154-6977-4789-bdd9-0871bbd239e6" />
 
-<img width="1920" height="983" alt="1_Ip_Config" src="https://github.com/user-attachments/assets/8bd473e6-130f-44ff-8f28-80a3d9b0ab4d" />
+<img width="1920" height="983" alt="1_Ip_Config" src="https://github.com/user-attachments/assets/4cb9b3d3-738e-41f8-bccf-4da68fa63434" />
+
 
 ### Step 2: Install the AD DS Role
 
@@ -133,9 +134,9 @@ The following configuration should be visible:
 
 - Computer name: **DC01**
 - Domain: **DanLab.com**
-- IPv4 address: **170.16.0.1**
+- IPv4 address: **172.16.0.1**
 
-<img width="1920" height="983" alt="4_Verify Configuration" src="https://github.com/user-attachments/assets/74ec05ae-fc30-4411-840e-c93e1ccafddc" />
+<img width="1920" height="983" alt="4_Verify Configuration" src="https://github.com/user-attachments/assets/90c87e8a-9ef3-4af9-aaa0-a18f813922fc" />
 
 ## Expected Outcome
 
