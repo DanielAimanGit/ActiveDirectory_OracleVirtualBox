@@ -33,3 +33,14 @@ As the IT administrator, I need to configure a shared folder on the Windows Serv
 - Configure NTFS permissions for the shared folder.
 - Test shared folder access using domain user accounts.
 - Verify that folder access is restricted according to the assigned permissions.
+
+## Tools and Services Used
+
+- Windows Server 2025
+- Windows 11 Client
+- Oracle VirtualBox
+- File Explorer
+- Advanced Sharing
+- Share Permissions
+- NTFS Permissions
+- Active Directory Domain Services (AD DS)
