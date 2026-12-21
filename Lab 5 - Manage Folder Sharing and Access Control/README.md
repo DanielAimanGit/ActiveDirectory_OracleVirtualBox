@@ -44,3 +44,31 @@ As the IT administrator, I need to configure a shared folder on the Windows Serv
 - Share Permissions
 - NTFS Permissions
 - Active Directory Domain Services (AD DS)
+
+## Administrative Workflow
+
+### Step 1: Open the Invoice Folder Properties
+
+- Sign in to the Windows Server.
+- Open **File Explorer**.
+- Navigate to the `Invoice` folder.
+- Right-click the folder and select **Properties**.
+- Open the **Sharing** tab.
+
+The `Invoice` folder will be used as the shared folder for this lab.
+
+<img width="1920" height="983" alt="1_Invoice file" src="https://github.com/user-attachments/assets/7655c01e-130c-49bd-b221-855ba172bb89" />
+
+<img width="1920" height="983" alt="1_Properties" src="https://github.com/user-attachments/assets/c2042cf7-d27b-4aa9-b26d-b1e6b907f04b" />
+
+### Step 2: Configure Share Permissions
+
+- Open **Advanced Sharing**.
+- Enable **Share this folder**.
+- Open the Share Permissions settings.
+- Add the Active Directory group `HR-Users`.
+- Assign **Change** and **Read** permissions.
+- Apply the changes.
+
+Share Permissions determine the level of access users have when accessing the folder over the network.
+
