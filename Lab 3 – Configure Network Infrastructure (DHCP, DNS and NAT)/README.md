@@ -83,3 +83,25 @@ The Remote Access role provides routing capabilities. The Routing role service i
 <img width="1920" height="983" alt="1_routing" src="https://github.com/user-attachments/assets/00722266-f69f-45f4-be4e-b5938cf38665" />
 
 <img width="1920" height="983" alt="1_Install" src="https://github.com/user-attachments/assets/2ceae0ff-4525-4ba2-ba9c-8b58b4d7e0d1" />
+
+### Step 2: Configure Routing and Remote Access with NAT
+
+- Open **Server Manager > Tools > Routing and Remote Access**.
+- Right-click the server name, `DC01`, and select **Configure and Enable Routing and Remote Access**.
+- Select **Network address translation (NAT)**.
+- Choose **Use this public interface to connect to the Internet**.
+- Continue through the wizard and complete the configuration.
+
+The NAT configuration allows internal network devices to share the server's external network connection.
+
+The `Ethernet` interface is selected as the external connection, while `Ethernet 2` is used for the internal lab network.
+
+<img width="1920" height="983" alt="2_tools" src="https://github.com/user-attachments/assets/dbbe6ea9-1905-46f6-97eb-a5cdf063b5ce" />
+
+<img width="1920" height="983" alt="2_tabs" src="https://github.com/user-attachments/assets/953911ab-6262-4c3c-93bf-b6e9b41b95df" />
+
+<img width="1920" height="983" alt="2_Nat Configuration" src="https://github.com/user-attachments/assets/eccb3b1e-7ffc-4b02-a49a-7d7f40f80d6c" />
+
+<img width="1920" height="983" alt="2_internet connection" src="https://github.com/user-attachments/assets/9760cf75-b4d8-405c-a987-d6c98266ecf1" />
+
+<img width="1920" height="983" alt="2_Finish" src="https://github.com/user-attachments/assets/c8a809f6-5ebc-43cd-bf6e-3b435f6538d8" />
