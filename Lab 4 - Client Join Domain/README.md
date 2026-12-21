@@ -77,7 +77,7 @@ Joining the domain changes the computer's membership from a workgroup to the sel
 
 <img width="1920" height="983" alt="2_restart" src="https://github.com/user-attachments/assets/c9e42884-8aa7-477c-bf8e-ae15e20ecc21" />
 
-### Step 4: Sign In with an Existing Domain Account
+### Step 3: Sign In with an Existing Domain Account
 
 - Wait for the Windows sign-in screen to appear.
 - Select **Other user** if the domain account option is not already displayed.
@@ -89,7 +89,7 @@ A domain user account is different from a local account on the client computer. 
 
 <img width="1920" height="983" alt="3_log in with existing account" src="https://github.com/user-attachments/assets/572b4980-51a1-4be9-add5-ac1529155c31" />
 
-### Step 5: Verify the Domain Sign-In
+### Step 4: Verify the Domain Sign-In
 
 - Open **Command Prompt** on the client computer.
 - Enter the following command:
@@ -99,3 +99,12 @@ A domain user account is different from a local account on the client computer. 
 The `whoami` command displays the account currently being used by the Windows session. The result `danlab\daniel` confirms that the user is signed in using the domain account rather than a local client account.
 
 <img width="1920" height="983" alt="3_verify" src="https://github.com/user-attachments/assets/b0c381bb-975d-45c6-8c5b-3beea761f1a3" />
+
+## Expected Outcome
+
+- The Windows 11 Pro client computer is identified as `CLIENT001`.
+- The client's membership is changed from `WORKGROUP` to the `danlab.com` domain.
+- Windows displays a welcome message confirming successful domain membership.
+- The client computer is restarted after joining the domain.
+- The user successfully signs in using the existing domain account `daniel@danlab.com`.
+- Running the `whoami` command returns `danlab\daniel`.
