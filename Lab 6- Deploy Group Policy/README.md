@@ -81,3 +81,17 @@ Drive Maps is located under Group Policy Preferences and allows administrators t
 
 <img width="1920" height="983" alt="2_drive map" src="https://github.com/user-attachments/assets/f52379b2-af6e-43ec-b6db-50c648daea1f" />
 
+### Step 4: Create and Configure a Mapped Drive
+
+- Right-click Drive Maps.
+- Select New and choose Mapped Drive.
+- Set the Action to Update.
+- Enter the shared folder network path `\\DC01\Invoice`.
+- Assign the drive letter `A:`.
+- Apply the configuration.
+
+The mapped drive configuration allows the shared `Invoice` folder to be automatically assigned to users receiving the Group Policy.
+
+<img width="1920" height="983" alt="2_tabs" src="https://github.com/user-attachments/assets/11c73f47-b6c0-41d6-96b8-ffdf956c2433" />
+
+<img width="1920" height="983" alt="2_tabs" src="https://github.com/user-attachments/assets/6291c8cc-d286-43b1-ac3b-dc3fdbd2720b" />
