@@ -20,3 +20,16 @@ NTFS permissions are then configured through the Security tab to allow the `HR-U
 
 After configuring the permissions, two different domain accounts are used to test access to the shared folder. The permitted account successfully creates a folder, while another account is unable to rename it because it does not have the required permission.
 
+## Scenario
+
+An organization has successfully deployed its Active Directory Domain Controller and created the necessary domain user accounts and security groups.
+
+As the IT administrator, I need to configure a shared folder on the Windows Server and manage access using Share Permissions and NTFS Permissions. I will grant the `HR-Users` group the required permissions and test folder access using different domain user accounts to verify that access is properly controlled.
+
+## Objectives
+
+- Configure a folder for network sharing.
+- Assign Share Permissions to an Active Directory group.
+- Configure NTFS permissions for the shared folder.
+- Test shared folder access using domain user accounts.
+- Verify that folder access is restricted according to the assigned permissions.
