@@ -56,3 +56,24 @@ The Computer Name tab displays the computer name and its current workgroup or do
 
 <img width="1920" height="983" alt="1_computer name change" src="https://github.com/user-attachments/assets/784514a3-f6b7-4c82-84f0-da4de8f3c8fe" />
 
+### Step 2: Change the Computer's Domain Membership
+
+- On the **Computer Name** tab, select **Change**.
+- In the Computer Name/Domain Changes window, keep the existing computer name as `CLIENT001`.
+- Under **Member of**, select **Domain**.
+- Enter `danlab.com`.
+- Select **OK** to continue.
+- When the Windows Security prompt appears, enter the username and password of an account that is permitted to join computers to the domain.
+- When Windows indicates that a restart is required, select **Restart Now**.
+- Allow the client computer to restart completely.
+  
+Joining the domain changes the computer's membership from a workgroup to the selected Active Directory domain.
+
+<img width="1920" height="983" alt="1_name and domain" src="https://github.com/user-attachments/assets/71dccd53-1812-4a32-9cfa-7cb42ad011d2" />
+
+<img width="1920" height="983" alt="2_add using permitted account" src="https://github.com/user-attachments/assets/05490625-7cf2-437e-978b-e3ba351b00db" />
+
+<img width="1920" height="983" alt="2_completed" src="https://github.com/user-attachments/assets/34dfb358-fba0-41c4-a7a1-25b25faef9c8" />
+
+<img width="1920" height="983" alt="2_restart" src="https://github.com/user-attachments/assets/c9e42884-8aa7-477c-bf8e-ae15e20ecc21" />
+
