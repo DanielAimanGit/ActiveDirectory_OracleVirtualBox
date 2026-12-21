@@ -38,4 +38,21 @@ As the IT administrator, I need to connect a Windows 11 client computer to the e
 - System Properties
 - Command Prompt
 
+## Administrative Workflow
+
+### Step 1: Open Advanced System Settings
+
+- Sign in to the Windows 11 client computer.
+- Open the **Power User menu** by right-clicking the Start button or pressing **Windows + X**.
+- Select **System**.
+- From the System page, open **Advanced system settings**.
+- In the System Properties window, select the **Computer Name** tab.
+
+The Computer Name tab displays the computer name and its current workgroup or domain membership. The client computer is initially shown as a member of `WORKGROUP`.
+
+<img width="1920" height="983" alt="1_system" src="https://github.com/user-attachments/assets/ce9996f9-81ed-4817-a20f-3c705f5d01f4" />
+
+<img width="1920" height="983" alt="1_advance system setting" src="https://github.com/user-attachments/assets/504ccaca-afcd-4041-83c4-8c88c306cdcb" />
+
+<img width="1920" height="983" alt="1_computer name change" src="https://github.com/user-attachments/assets/784514a3-f6b7-4c82-84f0-da4de8f3c8fe" />
 
