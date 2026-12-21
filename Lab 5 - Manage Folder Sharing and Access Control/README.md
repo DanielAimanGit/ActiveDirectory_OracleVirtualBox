@@ -78,3 +78,21 @@ Share Permissions determine the level of access users have when accessing the fo
 
 <img width="1920" height="983" alt="1_permission and apply" src="https://github.com/user-attachments/assets/51bd3b2e-89ad-478f-9e77-e461af8eee38" />
 
+### Step 3: Configure NTFS Permissions
+
+- Open the **Security** tab in the folder Properties.
+- Select **Edit** to modify the permissions.
+- Add the Active Directory group `HR-Users`.
+- Assign **Modify** permission.
+- Apply the changes.
+
+NTFS Permissions control access to the folder and its contents. The `HR-Users` group is granted Modify permission to manage the shared folder contents.
+
+<img width="1920" height="983" alt="2_Security tab" src="https://github.com/user-attachments/assets/0bc52688-e78e-4ace-bb2b-28dfafa841b8" />
+
+<img width="1920" height="983" alt="2_add hr users group" src="https://github.com/user-attachments/assets/8ffefeb8-5be7-4b62-b2ea-bba461e59028" />
+
+<img width="1920" height="983" alt="2_set permission and apply" src="https://github.com/user-attachments/assets/a019eec3-e5ef-472f-bdf1-6337426dcd70" />
+
+
+
