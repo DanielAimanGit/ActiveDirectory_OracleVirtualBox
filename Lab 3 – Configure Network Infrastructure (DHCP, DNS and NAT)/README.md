@@ -123,3 +123,28 @@ The DHCP Server role allows the server to automatically assign IP addresses and 
 <img width="1920" height="983" alt="3_dhcp server" src="https://github.com/user-attachments/assets/a5011074-f78e-4422-b8f7-e7260384e86d" />
 
 <img width="1920" height="983" alt="3_install" src="https://github.com/user-attachments/assets/7d1c8251-c17d-49b0-8ba1-dc552fe41ced" />
+
+### Step 4: Open DHCP Management and Create a Scope
+
+- Open **Server Manager > Tools > DHCP**.
+- Expand the DHCP server, `dc01.danlab.com`.
+- Right-click **IPv4** and select **New Scope**.
+- Enter `172.16.0.100-200` as the scope name.
+- Set the start IP address to `172.16.0.100`.
+- Set the end IP address to `172.16.0.200`.
+- Set the subnet mask to `255.255.255.0`.
+- Continue to the lease duration page.
+
+A DHCP scope defines the range of IP addresses that the DHCP server can distribute to client devices.
+
+<img width="1920" height="983" alt="4_dchp tools" src="https://github.com/user-attachments/assets/dca7a2ad-6cf7-49ab-9d45-f7febb472d63" />
+
+<img width="1920" height="983" alt="4_New Scope" src="https://github.com/user-attachments/assets/531f54ce-aff2-4fb8-94c9-d2903df39f38" />
+
+<img width="1920" height="983" alt="4_Scope name" src="https://github.com/user-attachments/assets/29278c7c-356b-4351-902f-cc3035f28ce9" />
+
+<img width="1920" height="983" alt="4_Ip Address Range" src="https://github.com/user-attachments/assets/1063c0a0-298b-4162-98e0-33b6f0fd0eac" />
+
+<img width="1920" height="983" alt="4_lease Duration" src="https://github.com/user-attachments/assets/009774d8-9db2-4d9e-9385-7b343a5d75f6" />
+
+
