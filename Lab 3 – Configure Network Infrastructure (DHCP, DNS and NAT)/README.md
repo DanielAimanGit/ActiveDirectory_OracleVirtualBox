@@ -147,4 +147,19 @@ A DHCP scope defines the range of IP addresses that the DHCP server can distribu
 
 <img width="1920" height="983" alt="4_lease Duration" src="https://github.com/user-attachments/assets/009774d8-9db2-4d9e-9385-7b343a5d75f6" />
 
+### Step 5: Configure DHCP Scope Options
+
+- Select **Yes, I want to configure these options now**.
+- On the **Router (Default Gateway)** page, enter `172.16.0.1`.
+- Select **Add** to include the address in the list.
+- Continue through the remaining wizard pages.
+- Complete the New Scope Wizard.
+
+The default gateway tells client devices where to send traffic when communicating with devices outside their local network.
+
+<img width="1920" height="983" alt="4_Dhcp options" src="https://github.com/user-attachments/assets/02b55838-efa9-42f1-9486-9d5cfd70764e" />
+
+<img width="1920" height="983" alt="4_Add Ip Address" src="https://github.com/user-attachments/assets/1d801faa-062a-4c0c-b7cc-e3efbc953438" />
+
+<img width="1920" height="983" alt="4_Finish" src="https://github.com/user-attachments/assets/97d8ba5f-e064-430d-b916-a502c3febf19" />
 
