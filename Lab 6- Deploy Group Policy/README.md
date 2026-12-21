@@ -108,3 +108,45 @@ The mapped network drive appears in File Explorer, confirming that the shared fo
 
 <img width="1280" height="960" alt="3_check mapped drive" src="https://github.com/user-attachments/assets/50802ae1-c61b-4379-836a-1f7e3b88e91a" />
 
+## Expected Outcome
+
+- The `Invoice Map` GPO is created and linked to the `HR` organizational unit.
+- Drive Maps is configured using Group Policy Preferences.
+- The shared `Invoice` folder is assigned to drive letter `A:`.
+- The mapped network drive appears on the Windows client.
+
+## Common Issues and Troubleshooting
+
+### Issue 1: The Mapped Drive Does Not Appear
+
+Possible causes:
+- The GPO is not linked to the correct organizational unit.
+- The user account is outside the GPO scope.
+- Group Policy has not been applied to the client.
+
+### Issue 2: The Network Path Cannot Be Accessed
+
+Possible causes:
+- The network path is incorrect.
+- The shared folder is unavailable.
+- The Windows client cannot communicate with the server.
+
+### Issue 3: The Mapped Drive Cannot Be Opened
+
+Possible causes:
+- The user does not have permission to access the shared folder.
+- Share Permissions are incorrectly configured.
+- NTFS Permissions do not allow access.
+
+### Issue 4: The Mapped Drive Is Not Assigned Correctly
+
+Possible causes:
+- The wrong drive letter was selected.
+- The mapped drive configuration is incorrect.
+- Another drive is already using the assigned letter.
+
+## What I Learned
+
+This lab helped me understand how to create and link Group Policy Objects to organizational units in Active Directory. I learned how to configure Drive Maps using Group Policy Preferences to automatically assign shared network folders to domain users.
+
+I also learned how to verify mapped network drives on a Windows client and understand how Group Policy simplifies the management of shared network resources.
