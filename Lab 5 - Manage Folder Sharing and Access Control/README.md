@@ -122,3 +122,47 @@ The account is unable to modify the folder, demonstrating that access is restric
 <img width="1280" height="960" alt="4_test account without permission" src="https://github.com/user-attachments/assets/7e4e18c1-3c15-4aa6-96fe-d90f69114627" />
 
 <img width="1280" height="960" alt="4_change name" src="https://github.com/user-attachments/assets/b3c67321-4d1d-4e1e-9744-5e70bc697ddb" />
+
+## Expected Outcome
+
+- The `Invoice` folder is configured for network sharing.
+- The `HR-Users` group is assigned the required Share Permissions.
+- NTFS Modify permission is assigned to the `HR-Users` group.
+- The permitted domain account successfully accesses and modifies the shared folder.
+- The account without the required permissions is prevented from modifying the folder.
+
+## Common Issues and Troubleshooting
+
+### Issue 1: The Shared Folder Cannot Be Accessed
+
+Possible causes:
+- The folder has not been configured for sharing.
+- The network path is incorrect.
+- The client cannot communicate with the Windows Server.
+
+### Issue 2: The Active Directory Group Cannot Be Added
+
+Possible causes:
+- The group name was entered incorrectly.
+- The group does not exist in Active Directory.
+- The wrong domain was selected.
+
+### Issue 3: The Permitted User Cannot Modify the Folder
+
+Possible causes:
+- The user is not a member of the `HR-Users` group.
+- The Share Permissions are incorrectly configured.
+- The NTFS permissions do not allow Modify access.
+
+### Issue 4: An Unauthorized User Can Modify the Folder
+
+Possible causes:
+- The user has inherited permissions from another group.
+- The folder permissions are too permissive.
+- The Share Permissions or NTFS Permissions have not been configured correctly.
+
+## What I Learned
+
+This lab helped me understand how to configure shared folders and manage access permissions in Windows Server. I learned how to assign Share Permissions and NTFS Permissions to an Active Directory group.
+
+I also learned how to test shared folder access using different domain user accounts and verify that users can only perform actions allowed by their assigned permissions.
