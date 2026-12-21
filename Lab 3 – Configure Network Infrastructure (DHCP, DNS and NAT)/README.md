@@ -163,3 +163,67 @@ The default gateway tells client devices where to send traffic when communicatin
 
 <img width="1920" height="983" alt="4_Finish" src="https://github.com/user-attachments/assets/97d8ba5f-e064-430d-b916-a502c3febf19" />
 
+### Step 6: Authorize the DHCP Server
+
+- In the DHCP console, right-click the server name, `dc01.danlab.com`.
+- Select **Authorize**.
+- Right-click the server again and select **Refresh**.
+- Check that the server displays an authorized status.
+
+DHCP authorization is required in an Active Directory environment. It prevents unauthorized DHCP servers from distributing IP addresses on the domain network.
+
+If the DHCP server has already been authorized, there is no need to authorize it again.
+
+<img width="1920" height="983" alt="4_Authorize and refresh" src="https://github.com/user-attachments/assets/0ad3c459-0593-4c86-8199-806c844395fc" />
+
+## Expected Outcome
+
+- The Remote Access role and Routing role service are installed on DC01.
+- RRAS is configured using Network Address Translation (NAT).
+- The `Ethernet` interface is selected as the external network connection.
+- The DHCP Server role and management tools are installed.
+- A DHCP scope is created using the range `172.16.0.100` to `172.16.0.200`.
+- The subnet mask is configured as `255.255.255.0`.
+- The default gateway is configured as `172.16.0.1`.
+- The DHCP server is authorized in Active Directory.
+
+## Common Issues and Troubleshooting
+
+### Issue 1: Client Does Not Receive an IP Address
+
+Possible causes:
+- The DHCP server has not been authorized.
+- The DHCP scope is inactive.
+- The DHCP Server service is not running.
+- The client is connected to the wrong VirtualBox network.
+
+Check the DHCP server authorization status, scope activation, service status, and client network adapter configuration.
+
+### Issue 2: Client Receives an IP Address but Cannot Access the Internet
+
+Possible causes:
+- NAT is configured on the wrong network interface.
+- The external interface does not have an upstream connection.
+- The client has an incorrect default gateway.
+- RRAS is not running correctly.
+
+Check that `Ethernet` is selected as the external interface and that the client receives `172.16.0.1` as its default gateway.
+
+### Issue 3: Client Cannot Locate the Active Directory Domain
+
+Possible causes:
+- The DHCP scope provides an incorrect DNS server address.
+- The DNS domain name is missing or incorrect.
+- The client is using an external DNS server instead of the domain controller.
+
+Check that the client uses `172.16.0.1` as its DNS server and that the DNS domain name is `DanLab.com`.
+
+---
+
+## What I Learned
+
+This lab helped me understand how routing, NAT, and DHCP work together in a network environment.
+
+I learned that RRAS provides routing capabilities, while NAT allows multiple internal devices to share an external network connection. DHCP simplifies network administration by automatically assigning IP addresses and other network settings to client devices.
+
+These configurations are important for managing client connectivity and providing network services in a domain environment.
