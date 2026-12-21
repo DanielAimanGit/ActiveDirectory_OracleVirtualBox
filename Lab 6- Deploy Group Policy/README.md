@@ -65,3 +65,19 @@ The `Invoice Map` GPO is created and linked to the `HR` organizational unit so t
 <img width="1920" height="983" alt="1_create Gp" src="https://github.com/user-attachments/assets/e2c78115-f925-45f2-9cd5-e0d7c5131438" />
 
 <img width="1920" height="983" alt="1_map" src="https://github.com/user-attachments/assets/0bbc1c01-b0cd-4421-a804-722e2fbe4633" />
+
+### Step 3: Edit the Group Policy Object
+
+- Locate the `Invoice Map` GPO.
+- Right-click the GPO and select Edit.
+- Navigate to User Configuration.
+- Open Preferences.
+- Select Windows Settings.
+- Open Drive Maps.
+
+Drive Maps is located under Group Policy Preferences and allows administrators to configure network drives for domain users.
+
+<img width="1920" height="983" alt="2_edit gpo" src="https://github.com/user-attachments/assets/a7dfe8c9-a748-4024-8c1e-f6e082b2f65c" />
+
+<img width="1920" height="983" alt="2_drive map" src="https://github.com/user-attachments/assets/f52379b2-af6e-43ec-b6db-50c648daea1f" />
+
