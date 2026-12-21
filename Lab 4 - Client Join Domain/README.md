@@ -29,3 +29,12 @@ As the IT administrator, I need to connect a Windows 11 client computer to the e
 - Change the computer's membership from a workgroup to the `danlab.com` domain
 - Authenticate the domain join using an authorized domain account
 - Restart the client computer after joining the domain
+
+## Tools and Services Used
+
+- Windows 11 Pro
+- Oracle VirtualBox
+- Windows Settings
+- System Properties
+- Active Directory Domain Services (AD DS)
+- Command Prompt
