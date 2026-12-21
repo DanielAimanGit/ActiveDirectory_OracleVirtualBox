@@ -36,5 +36,6 @@ As the IT administrator, I need to connect a Windows 11 client computer to the e
 - Oracle VirtualBox
 - Windows Settings
 - System Properties
-- Active Directory Domain Services (AD DS)
 - Command Prompt
+
+
