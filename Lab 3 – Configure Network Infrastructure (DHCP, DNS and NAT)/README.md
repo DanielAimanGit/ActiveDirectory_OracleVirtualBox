@@ -105,3 +105,21 @@ The `Ethernet` interface is selected as the external connection, while `Ethernet
 <img width="1920" height="983" alt="2_internet connection" src="https://github.com/user-attachments/assets/9760cf75-b4d8-405c-a987-d6c98266ecf1" />
 
 <img width="1920" height="983" alt="2_Finish" src="https://github.com/user-attachments/assets/c8a809f6-5ebc-43cd-bf6e-3b435f6538d8" />
+
+### Step 3: Install the DHCP Server Role
+
+- Open **Server Manager**.
+- Select **Manage > Add Roles and Features**.
+- Choose **Role-based or feature-based installation**.
+- Select the local server, `DC01`.
+- Select the **DHCP Server** role.
+- Add the required DHCP management tools when prompted.
+- Continue to the confirmation page and select **Install**.
+
+The DHCP Server role allows the server to automatically assign IP addresses and network configuration to client devices.
+
+<img width="1920" height="983" alt="3_add roles dhcp" src="https://github.com/user-attachments/assets/a94a49e8-afc0-46ca-aaac-0244c50cc373" />
+
+<img width="1920" height="983" alt="3_dhcp server" src="https://github.com/user-attachments/assets/a5011074-f78e-4422-b8f7-e7260384e86d" />
+
+<img width="1920" height="983" alt="3_install" src="https://github.com/user-attachments/assets/7d1c8251-c17d-49b0-8ba1-dc552fe41ced" />
