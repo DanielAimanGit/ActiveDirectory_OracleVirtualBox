@@ -29,7 +29,9 @@ As the IT administrator, I need to connect a Windows 11 client computer to the e
 - Change the computer's membership from a workgroup to the `danlab.com` domain
 - Authenticate the domain join using an authorized domain account
 - Restart the client computer after joining the domain
-
+- Sign in using an existing domain user account.
+- Verify the domain account using Command Prompt.
+  
 ## Tools and Services Used
 
 - Windows 11 Pro
@@ -108,3 +110,32 @@ The `whoami` command displays the account currently being used by the Windows se
 - The client computer is restarted after joining the domain.
 - The user successfully signs in using the existing domain account `daniel@danlab.com`.
 - Running the `whoami` command returns `danlab\daniel`.
+
+## Common Issues and Troubleshooting
+
+### Issue 1: The Client Cannot Find the Domain
+
+Possible causes:
+- The client is not connected to the correct VirtualBox network.
+- The client cannot communicate with the domain controller.
+- The client is using an incorrect DNS server.
+- The domain name was entered incorrectly.
+
+### Issue 2: The Domain Join Credentials Are Rejected
+
+Possible causes:
+- The username or password is incorrect.
+- The account does not have permission to join computers to the domain.
+- The username is entered in an incorrect format.
+
+### Issue 3: The Domain Join Succeeds but Domain Sign-In Fails
+
+Possible causes:
+- The username or password entered at sign-in is incorrect.
+- The domain user account is disabled or locked.
+- The client cannot communicate with a domain controller.
+- A local account was selected instead of the domain account.
+
+## What I Learned
+
+This lab helped me understand how to join a Windows client computer to an existing Active Directory domain. I learned how to access the computer's domain membership settings, enter the domain name and authorize the domain join using an account with the required permissions.
