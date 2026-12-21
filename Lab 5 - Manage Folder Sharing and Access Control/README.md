@@ -94,5 +94,31 @@ NTFS Permissions control access to the folder and its contents. The `HR-Users` g
 
 <img width="1920" height="983" alt="2_set permission and apply" src="https://github.com/user-attachments/assets/a019eec3-e5ef-472f-bdf1-6337426dcd70" />
 
+### Step 4: Test Access Using a Permitted Domain Account
 
+- Sign in to the Windows client using the permitted domain account `dan@danlab.com`.
+- Open the Run dialog using **Windows + R**.
+- Enter the shared folder path `\\DC01\Invoice`.
+- Access the shared folder.
+- Create a test folder named `Company A`.
 
+The permitted domain account successfully accesses the shared folder and creates a new folder.
+
+<img width="1920" height="983" alt="3_log hr permitted account" src="https://github.com/user-attachments/assets/5a630c6a-da54-47be-a6fc-90e6dfa1aa36" />
+
+<img width="1280" height="960" alt="3_run command path" src="https://github.com/user-attachments/assets/a750eb5d-5377-46da-9485-6ca4984dfaf0" />
+
+<img width="1280" height="960" alt="3_Test permission" src="https://github.com/user-attachments/assets/634af938-a2a4-414b-8a22-9e302f327066" />
+
+### Step 5: Test Access Using an Account Without Permission
+
+- Sign in using another domain account, `james@danlab.com`.
+- Open the shared folder using `\\DC01\Invoice`.
+- Attempt to rename the existing `Company A` folder.
+- Observe the access denied message displayed by Windows.
+
+The account is unable to modify the folder, demonstrating that access is restricted according to the assigned permissions.
+
+<img width="1280" height="960" alt="4_test account without permission" src="https://github.com/user-attachments/assets/7e4e18c1-3c15-4aa6-96fe-d90f69114627" />
+
+<img width="1280" height="960" alt="4_change name" src="https://github.com/user-attachments/assets/b3c67321-4d1d-4e1e-9744-5e70bc697ddb" />
