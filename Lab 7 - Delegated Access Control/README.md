@@ -29,3 +29,44 @@ As the IT administrator, I need to create an IT support account and assign it de
 - Delegate administrative permissions to an Active Directory group.
 - Install Remote Server Administration Tools (RSAT) on a Windows client.
 - Test delegated permissions using the IT support account.
+
+## Administrative Workflow
+
+### Step 1: Create the IT Support Account and Groups
+
+- Sign in to the Windows Server.
+- Open Active Directory Users and Computers.
+- Navigate to the `IT` organizational unit.
+- Create the `IT-Users` security group.
+- Create a user account named `IT Support`.
+- Create a security group named `Delegated Admins`.
+- Add the `IT Support` account to the `Delegated Admins` group.
+
+The IT support account and security groups are created to manage delegated administrative access within the Active Directory environment.
+
+<img width="1920" height="983" alt="1_create group" src="https://github.com/user-attachments/assets/26e2490c-0ff5-4ef5-bfa6-addef804b60f" />
+
+<img width="1920" height="983" alt="1_delegated admins" src="https://github.com/user-attachments/assets/ee154405-0d20-48d8-8c21-8c35c6f3e7ae" />
+
+<img width="1920" height="983" alt="1_create user" src="https://github.com/user-attachments/assets/22d01a27-f486-4b1b-a011-a6c254e6df2a" />
+
+<img width="1920" height="983" alt="1_apply group" src="https://github.com/user-attachments/assets/23a12258-3c6c-43ff-8272-6fc330c0b37c" />
+
+### Step 2: Delegate Control to the HR Organizational Unit
+
+- Open Active Directory Users and Computers.
+- Right-click the `HR` organizational unit.
+- Select Delegate Control.
+- Add the `Delegated Admins` group.
+- Select the appropriate administrative tasks.
+- Complete the Delegation of Control Wizard.
+
+The delegated permissions allow members of the `Delegated Admins` group to perform selected administrative tasks within the `HR` organizational unit without requiring full domain administrator privileges.
+
+<img width="1920" height="983" alt="2_delegate control" src="https://github.com/user-attachments/assets/5f684a26-ae30-477e-a38f-a4b4bb3887bb" />
+
+<img width="1920" height="983" alt="2_add group" src="https://github.com/user-attachments/assets/e488166d-b358-4d3c-9399-12aeb46d49c0" />
+
+<img width="1920" height="983" alt="2_permission" src="https://github.com/user-attachments/assets/3fcc3bed-f978-4a7a-9192-81651d347f63" />
+
+
