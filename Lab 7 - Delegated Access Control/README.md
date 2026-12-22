@@ -85,3 +85,23 @@ RSAT allows administrators to manage Active Directory remotely from a Windows cl
 
 <img width="1920" height="983" alt="3_download Rsat" src="https://github.com/user-attachments/assets/75260aa1-0321-4c9b-bf5e-f7c0c72b19ea" />
 
+### Step 4: Test Delegated Administrative Permissions
+
+- Open Windows Tools on the Windows client.
+- Launch Active Directory Users and Computers.
+- Sign in using the `IT Support` domain account.
+- Navigate to the `HR` organizational unit.
+- Create a test user account.
+- Attempt to delete a group without the required permissions.
+- Verify the access denied message.
+
+The IT support account can perform the delegated administrative tasks within the `HR` organizational unit but cannot perform actions outside the permissions assigned to it.
+
+<img width="1920" height="983" alt="4_it support account" src="https://github.com/user-attachments/assets/a44b7382-25ff-416e-a2ec-30d76c67b4cb" />
+
+<img width="1920" height="983" alt="4_windows tool" src="https://github.com/user-attachments/assets/2be9ae23-2654-471b-9798-24518c1539b4" />
+
+<img width="1920" height="983" alt="4_create account" src="https://github.com/user-attachments/assets/5fd4ed5e-4750-42fc-a1d8-e90c9ff9335a" />
+
+<img width="1920" height="983" alt="4_delete group test" src="https://github.com/user-attachments/assets/5e05c070-cdbc-4b7a-a926-4bc41843a01f" />
+
