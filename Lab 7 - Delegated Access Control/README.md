@@ -69,4 +69,19 @@ The delegated permissions allow members of the `Delegated Admins` group to perfo
 
 <img width="1920" height="983" alt="2_permission" src="https://github.com/user-attachments/assets/3fcc3bed-f978-4a7a-9192-81651d347f63" />
 
+### Step 3: Install Remote Server Administration Tools
+
+- Sign in to the Windows 11 client.
+- Open Settings.
+- Navigate to System.
+- Select Optional Features.
+- Open View Features.
+- Find and install RSAT: Active Directory Domain Services and Lightweight Directory Services Tools.
+
+RSAT allows administrators to manage Active Directory remotely from a Windows client without needing to perform administrative tasks directly on the Domain Controller.
+
+
+<img width="1920" height="983" alt="3_admin account" src="https://github.com/user-attachments/assets/4de183f0-eef9-4820-83c8-628b2b6e103c" />
+
+<img width="1920" height="983" alt="3_download Rsat" src="https://github.com/user-attachments/assets/75260aa1-0321-4c9b-bf5e-f7c0c72b19ea" />
 
