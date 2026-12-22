@@ -105,3 +105,46 @@ The IT support account can perform the delegated administrative tasks within the
 
 <img width="1920" height="983" alt="4_delete group test" src="https://github.com/user-attachments/assets/5e05c070-cdbc-4b7a-a926-4bc41843a01f" />
 
+## Expected Outcome
+
+- The `IT Support` account is created and added to the `Delegated Admins` group.
+- The `Delegated Admins` group is assigned administrative permissions over the `HR` organizational unit.
+- RSAT is installed on the Windows client.
+- The IT support account successfully performs delegated administrative tasks.
+- Actions outside the assigned permissions are restricted.
+
+## Common Issues and Troubleshooting
+
+### Issue 1: The Delegated Admins Group Cannot Be Added
+
+Possible causes:
+- The group name was entered incorrectly.
+- The group does not exist in Active Directory.
+- The wrong domain was selected.
+
+### Issue 2: Delegated Permissions Are Not Working
+
+Possible causes:
+- The delegation was configured on the wrong organizational unit.
+- The IT support account is not a member of the `Delegated Admins` group.
+- The required administrative tasks were not selected.
+
+### Issue 3: Active Directory Users and Computers Cannot Be Opened on the Client
+
+Possible causes:
+- RSAT has not been installed.
+- The Active Directory tools were not selected during installation.
+- The Windows client cannot communicate with the Domain Controller.
+
+### Issue 4: The IT Support Account Cannot Perform Administrative Tasks
+
+Possible causes:
+- The account is not using the correct domain credentials.
+- The account does not have the required delegated permissions.
+- The task is outside the scope of the delegated organizational unit.
+
+## What I Learned
+
+This lab helped me understand how to delegate administrative control in Active Directory using security groups and the Delegation of Control Wizard. I learned how to assign specific administrative permissions to an IT support account without granting full domain administrator privileges.
+
+I also learned how to install RSAT on a Windows client and use Active Directory Users and Computers to manage domain resources remotely. Testing the account helped me understand how delegated permissions restrict administrative actions according to the assigned privileges.
